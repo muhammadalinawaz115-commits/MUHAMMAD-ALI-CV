@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navbar with Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">MUHAMMAD ALI NAWAZ </div>
+        
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+           <li><a href="#about">About</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <button>🔍</button>
+        </div>
+    </nav>
+<script>
+    const btn = document.querySelector(".search-box button");
+    const input = document.querySelector(".search-box input");
+
+    btn.onclick = () => {
+        if(input.value === ""){
+            alert("Please enter something");
+        } else {
+            alert("You searched: " + input.value);
+        }
+    }
+</script>
+<div class="profile">
+
+    <img src="ali.png.png">
+    <h2>HI I AM A FROUNTEND WEB DEVELOPER & I AM STUDENT OF SMIT INSTITUTE OF KARACHI</h2>
+     <p style="color: aliceblue;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Provident nulla eligendi dolore distinctio nisi, possimus neque soluta illum debitis quo facere iure mollitia sequi molestias corporis praesentium beatae ipsum aliquid?</p>
+     
+    </div>
+    
+
+  <div class="about-content">
+    <h2>About Me</h2>
+    <p>I am a web developer...</p>
+  </div>
+</section>
+
+
+<section class="about" id="about">
+    <h1>About Me</h1>
+
+    <div class="about-card">
+        <div class="about-img">
+            <img src="ali.png.png" alt="Muhammad Ali Nawaz">
+        </div>
+
+        <div class="about-info">
+            <h2>Muhammad Ali Nawaz</h2>
+            <h3>Web Developer | SMIT Student</h3>
+
+            <p>
+                Hello! I am Muhammad Ali Nawaz, a student of SMIT Institute.
+                I am learning modern web development and love creating
+                clean, responsive websites.
+            </p>
+
+            <p>
+                Mujhe HTML, CSS aur JavaScript ka strong interest hai
+                aur main future mein full-stack developer banna chahta hoon.
+            </p>
+
+            <div class="service">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="service" id="service">
+    <h1>My Service</h1>
+
+    <div class="service-box">
+        <div class="service-card">
+            <h2>Web Design</h2>
+            <p>
+                Modern aur responsive website design using HTML & CSS.
+                Mobile aur desktop dono ke liye perfect.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>Web Development</h2>
+            <p>
+                Dynamic websites with clean code using JavaScript.
+                Fast aur user-friendly experience.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h2>Responsive Layout</h2>
+            <p>
+                Website har screen pe properly adjust hoti hai
+                (Mobile, Tablet, Desktop).
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h1>Contact Me</h1>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+ <footer class="footer">
+        <h2>Muhammad Ali Nawaz</h2>
+        <p>Web Developer | SMIT Student</p>
+        <p>© 2025 All Rights Reserved</p>
+    </footer>
+
+<script>
+window.addEventListener("scroll", () => {
+    const reveals = document.querySelectorAll(".reveal");
+
+    reveals.forEach(section => {
+        const windowHeight = window.innerHeight;
+        const sectionTop = section.getBoundingClientRect().top;
+        const revealPoint = 100;
+
+        if (sectionTop < windowHeight - revealPoint) {
+            section.classList.add("active");
+        }
+    });
+});
+</script>
+<!-- Typed.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+var typed = new Typed('.typed', {
+    strings: [" HELLO I AM MUHAMMAD ALI NAWAZ FRONTANT WEB DEVELOPER"],
+     
+    typeSpeed: 50,
+    backSpeed: 10,
+    loop: true
+});
+</script>
+
+
+</body>
+</html>
